@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Довгі числа (ООП)</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1>Довгі цілі числа</h1>
+      <p class="lead">
+        Клас <code>LongInteger</code> — динамічний масив цифр, арифметика довгих цілих та порівняння.
+      </p>
+    </header>
+
+    <main class="grid">
+      <section class="card">
+        <h2>Операнди</h2>
+        <label>Число A</label>
+        <input type="text" id="inputA" value="12345678901234567890" spellcheck="false" />
+
+        <label>Число B</label>
+        <input type="text" id="inputB" value="999" spellcheck="false" />
+      </section>
+
+      <section class="card">
+        <h2>Операції</h2>
+        <div class="ops">
+          <button type="button" data-op="add">A + B</button>
+          <button type="button" data-op="sub">A − B</button>
+          <button type="button" data-op="mul">A × B</button>
+          <button type="button" data-op="div">A ÷ B (частка й залишок)</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Степінь A<sup>B</sup></h2>
+        <p class="hint">Показник — невід’ємне ціле; для великих степенів обчислення може тривати довго.</p>
+        <button type="button" id="btnPow">Обчислити A<sup>B</sup></button>
+      </section>
+
+      <section class="card">
+        <h2>Відношення</h2>
+        <div class="ops rel">
+          <button type="button" data-rel="eq">A = B</button>
+          <button type="button" data-rel="ne">A ≠ B</button>
+          <button type="button" data-rel="lt">A &lt; B</button>
+          <button type="button" data-rel="le">A ≤ B</button>
+          <button type="button" data-rel="gt">A &gt; B</button>
+          <button type="button" data-rel="ge">A ≥ B</button>
+        </div>
+      </section>
+
+      <section class="card card-wide">
+        <h2>Результат</h2>
+        <pre id="output" class="output" aria-live="polite"></pre>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Курсовий міні-проєкт · JavaScript · ООП</span>
+    </footer>
+
+    <script src="js/LongInteger.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
